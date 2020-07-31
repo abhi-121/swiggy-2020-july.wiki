@@ -13,7 +13,7 @@ Welcome to the swiggy-2020-july wiki! -> Go language
 
 ## 3. Code Coverage
 
-    go tool cover -html=coverage.out
+*  go tool cover -html=coverage.out
 
 ## 4. Make file
 
