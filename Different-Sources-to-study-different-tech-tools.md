@@ -17,5 +17,5 @@ Welcome to the swiggy-2020-july wiki! -> Go language
 
 ## 4. Make file
 
-* https://tutorialedge.net/golang/makefiles-for-go-developers/
+ https://tutorialedge.net/golang/makefiles-for-go-developers/
 
